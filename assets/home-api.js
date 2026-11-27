@@ -154,7 +154,7 @@
     }
     window.initHomeContent?.();
   };
-  fetch('/api/home.json', {credentials: 'same-origin', cache: 'no-store', headers: {'Accept': 'application/json'}})
+  fetch('/api/home.json?ts=' + Date.now(), {credentials: 'same-origin', cache: 'no-store', headers: {'Accept': 'application/json'}})
     .then(async (response) => {
       if (!response.ok || !(response.headers.get('Content-Type') || '').includes('application/json')) throw new Error('API 不可用');
       return response.json();
