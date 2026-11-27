@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#100b16">
+<title>试玩</title>
+<style>
+ :root{--local-bar:54px;--supplier-cut:52px}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050806;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}.game-topbar{position:fixed;z-index:5;inset:0 0 auto;height:calc(var(--local-bar) + env(safe-area-inset-top));padding:env(safe-area-inset-top) 14px 0;display:grid;grid-template-columns:minmax(76px,1fr) minmax(0,2fr) minmax(76px,1fr);align-items:center;background:#fff;border-bottom:1px solid #eee8f3;color:#24192d;box-shadow:0 2px 10px #2e18300d}.game-topbar a,.game-topbar button{font:inherit;font-size:14px;font-weight:800;color:#7441c8;text-decoration:none;border:0;background:transparent;padding:10px 0;cursor:pointer}.game-topbar a{text-align:left}.game-topbar button{text-align:right}.game-topbar strong{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center;font-size:16px}.frame-window{position:fixed;z-index:1;left:0;right:0;top:calc(var(--local-bar) + env(safe-area-inset-top));bottom:0;overflow:hidden;background:#050806}.frame-window iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;background:#050806}.frame-window.crop-supplier iframe{top:calc(-1 * var(--supplier-cut));height:calc(100% + var(--supplier-cut))}.loading{position:fixed;inset:calc(var(--local-bar) + env(safe-area-inset-top)) 0 0;z-index:3;display:grid;place-items:center;padding:24px;background:#f8f4fc;color:#392a46;text-align:center;transition:opacity .18s ease}.loading.done{pointer-events:none;opacity:0}.loading section{max-width:360px}.loading i{display:block;width:42px;height:42px;margin:0 auto 18px;border:4px solid #7441c830;border-top-color:#7441c8;border-radius:50%;animation:spin .8s linear infinite}.loading h1{font-size:22px;margin:0 0 8px}.loading p{margin:0;color:#8d8494}@keyframes spin{to{transform:rotate(360deg)}}
+ </style>
+</head>
+<body>
+<header class="game-topbar"><a href="/hub-games.html" aria-label="返回试玩大厅">&#8249; 返回</a><strong id="gameName">试玩</strong><button id="reloadGame" type="button">重新加载</button></header>
+<div class="frame-window" id="frameWindow"><iframe id="gameFrame" title="试玩" allow="autoplay; fullscreen; gamepad; clipboard-read; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div class="loading" id="loading"><section><i></i><h1>正在建立站点连接</h1><p>正在载入游戏页面，请稍候…</p></section></div>
+<script>
+const frame=document.getElementById('gameFrame');
+const loading=document.getElementById('loading');
+const reload=document.getElementById('reloadGame');
+frame.addEventListener('load',()=>loading.classList.add('done'));
+reload.addEventListener('click',()=>{loading.classList.remove('done');frame.src=frame.src;setTimeout(()=>loading.classList.add('done'),12000)});
+setTimeout(()=>loading.classList.add('done'),12000);
+(async()=>{
+  const id=new URLSearchParams(location.search).get('id')||'';
+  const fail=(message)=>{loading.classList.remove('done');loading.innerHTML='<section><h1>无法打开游戏</h1><p></p><a href="/hub-games.html" style="color:#7441c8">返回试玩大厅</a></section>';loading.querySelector('p').textContent=message;};
+  try{
+    const map=await fetch('/data/game-shells.json',{cache:'no-cache'}).then((r)=>r.json());
+    const game=map[id];
+    if(!game||!game[1])throw new Error('游戏不存在或未配置试玩地址');
+    const name=game[0]||'试玩';
+    document.title=name+' - 试玩';
+    document.getElementById('gameName').textContent=name;
+    frame.title=name;
+    try{const host=new URL(game[1]).hostname.toLowerCase();if(host==='softdome.games'||host.endsWith('.softdome.games'))document.getElementById('frameWindow').classList.add('crop-supplier');}catch(_){}
+    frame.src=game[1];
+  }catch(e){fail(e.message||'加载失败');}
+})();
+</script>
+</body>
+</html>

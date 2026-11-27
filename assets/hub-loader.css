@@ -1,0 +1,12 @@
+*{box-sizing:border-box}
+html,body{min-height:100%;margin:0}
+body.hub-loading-page{min-height:100svh;padding-bottom:78px!important;color:#223e35!important;background:#eff7f3!important;background-image:linear-gradient(135deg,#eff7f3,#e6f0eb)!important;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.hub-loading-page:before,.hub-loading-page:after{content:none!important;display:none!important}
+.loader-shell{width:min(1180px,calc(100% - 28px));min-height:calc(100svh - 170px);margin:0 auto;display:grid;place-items:center;padding:24px 0 75px}
+.loader-state{text-align:center}
+.loader-spinner{width:42px;height:42px;margin:0 auto 15px;border:3px solid #d8e8dd;border-top-color:#206c50;border-radius:50%;animation:loaderSpin .85s linear infinite}
+.loader-state h1{margin:0;color:#223e35;font-size:15px;font-weight:700;line-height:1.5}
+.hub-loading-page .ng-bottom-nav__item[aria-current="page"] .ng-bottom-nav__label{color:#206c50!important}
+@keyframes loaderSpin{to{transform:rotate(360deg)}}
+@media(max-width:780px){body.hub-loading-page{padding-bottom:43px!important}.loader-shell{width:calc(100% - 24px);min-height:calc(100svh - 120px);padding:18px 0 62px}.loader-spinner{width:37px;height:37px;margin-bottom:13px}.loader-state h1{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.loader-spinner{animation:none}}

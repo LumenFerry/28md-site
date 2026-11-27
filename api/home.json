@@ -1,0 +1,235 @@
+{
+  "site": {
+    "name": "NG集团官方",
+    "brand": "/assets/aurora-brand.webp",
+    "login_icon": "/assets/aurora-login.webp",
+    "login_link": "/hub-account.html",
+    "login_text": "登录/注册",
+    "apps_title": "推荐平台 / 品质保障",
+    "enter_text": "点击进入",
+    "footer": "© 灰少导航三",
+    "primary_color": "#206c50",
+    "secondary_color": "#246448",
+    "service_link": "/hub-service.html",
+    "service_text": "联系客服"
+  },
+  "visible": {
+    "header": true,
+    "banner": true,
+    "announce": true,
+    "quicklinks": true,
+    "apps": true,
+    "footer": true,
+    "bottom": true,
+    "service": true
+  },
+  "banner_delay": 5000,
+  "ticker_speed": 22,
+  "banners": [
+    {
+      "title": "官方导航",
+      "image": "/assets/aurora-banner.webp",
+      "url": "#"
+    }
+  ],
+  "announcements": [
+    "欢迎访问本站。1000秒反688"
+  ],
+  "apps": [
+    {
+      "id": 4,
+      "name": "问鼎娱乐",
+      "url": "https://krlutn.tckqxx.com/app/register.php?site_id=1020&pt=25D5D7F9-50E1-F838-9B83-D8505542F125",
+      "image": "/uploads/58ed2934483f6c99d753d79b61cd52c22f25.webp",
+      "category_id": "none",
+      "badge": "热门",
+      "subtitle": ""
+    },
+    {
+      "id": 19,
+      "name": "鼎峰国际. 问鼎2",
+      "url": "https://zekfsj.tckqxx.com/app/register.php?site_id=1060&topId=5751795656381734&selfPlanId=898185",
+      "image": "/uploads/e68d782d39647df643b9eb87ae1361f6c9a7.webp",
+      "category_id": "1",
+      "badge": "大热门",
+      "subtitle": ""
+    },
+    {
+      "id": 2,
+      "name": "西海岸",
+      "url": "https://moffym.hcjwj.com/app/register.php?site_id=2090&pt=4096DAAF-DF08-2B90-6E0B-11E98103B251",
+      "image": "/uploads/9786c3526bf10d9b2bab5537f2103429eee9.webp",
+      "category_id": "1",
+      "badge": "热门",
+      "subtitle": "优质平台快捷入口"
+    },
+    {
+      "id": 1,
+      "name": "真龙国际",
+      "url": "https://muadew.tprsmi.com/app/register.php?site_id=1069&app_id=a17001&pt=EE6FBA01-78AE-1DE2-26EB-0D15D649A553",
+      "image": "/assets/demo-platform-01.webp",
+      "category_id": "1",
+      "badge": "官方",
+      "subtitle": "优质平台快捷入口"
+    },
+    {
+      "id": 20,
+      "name": "永恒国际",
+      "url": "https://muadew.tprsmi.com/app/register.php?site_id=1069&app_id=a17002&pt=125A73C9-CFDC-EC90-2B6E-F69D8A0CB88F",
+      "image": "/uploads/ac78779a48f15cc9316d467a4b3cd6b450fb.webp",
+      "category_id": "1",
+      "badge": "热门",
+      "subtitle": ""
+    },
+    {
+      "id": 12,
+      "name": "纵横国际",
+      "url": "http://xnqwzf.tckqxx.com/app/register.php?site_id=1067&topId=8121785229485665&selfPlanId=295681",
+      "image": "/uploads/53d49e6864505a62db5aace80c692c4fd013.webp",
+      "category_id": "none",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 11,
+      "name": "壹号娱乐",
+      "url": "https://gfvgx.jgqvji.com/app/register.php?site_id=800&pt=EDAC8BB0-9501-9EA9-B019-59992D9A846E",
+      "image": "/uploads/c0dab096865e6670333634673e68b63af208.webp",
+      "category_id": "none",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 18,
+      "name": "亿万28",
+      "url": "https://peldfa.fnbpsw.com/app/register.php?site_id=1017&topId=2161764308998270",
+      "image": "/uploads/09d859cef5d5e00cb56e7db1ba08e12198ae.webp",
+      "category_id": "1",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 5,
+      "name": "胜天国际",
+      "url": "https://dspeoql.tprsmi.com/app/register.php?site_id=1058&topId=7861781353430782&selfPlanId=65650",
+      "image": "/uploads/dde5e23d86106b8405f671f965cc7fa815ae.webp",
+      "category_id": "none",
+      "badge": "热门",
+      "subtitle": ""
+    },
+    {
+      "id": 6,
+      "name": "新时代",
+      "url": "https://ealdkvoi.fnbpsw.com/app/register.php?site_id=1059&topId=9891782139041913&selfPlanId=915558",
+      "image": "/uploads/10b4ebdfcd75e1e702ce57d234133f69d992.webp",
+      "category_id": "none",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 9,
+      "name": "多多28",
+      "url": "https://upxqez.tckqxx.com/app/register.php?site_id=1021&topId=8471764305381716",
+      "image": "/uploads/8150926fe93abb87a62230086d551e6cbae4.webp",
+      "category_id": "none",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 7,
+      "name": "非凡娱乐",
+      "url": "https://lncqc.jgqvji.com/app/register.php?site_id=1050&topId=9221774683677474&selfPlanId=4684461",
+      "image": "/uploads/10b2a586297db25b40a46e5b23cf02891824.webp",
+      "category_id": "none",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 14,
+      "name": "戴高乐",
+      "url": "https://hbffbr.hcjwj.com/app/register.php?site_id=2091&pt=6335BF3A-3349-43EE-08F0-5B66B3B3B122",
+      "image": "/uploads/9cd54139583cb981d1c9ba465d2fde68c576.webp",
+      "category_id": "1",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 3,
+      "name": "汇赢国际",
+      "url": "https://eqglsg.hcjwj.com/app/register.php?site_id=1062&topId=993401&selfPlanId=1040984",
+      "image": "/assets/demo-platform-03.webp",
+      "category_id": "1",
+      "badge": "热门",
+      "subtitle": "品质服务 · 快速访问"
+    },
+    {
+      "id": 8,
+      "name": "巅峰娱乐",
+      "url": "https://gfvgx.jgqvji.com/app/register.php?site_id=1030&pt=2D269CD1-EF5C-2E1A-0848-CF0D0E55BB38",
+      "image": "/uploads/6e716d757cf472c189e0bb6563cbf7aaa193.webp",
+      "category_id": "none",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 13,
+      "name": "超凡国际",
+      "url": "https://mgokgd.jgqvji.com/app/register.php?site_id=1032&pt=F3859393-4F02-5A23-23DA-05DD1E2CE587",
+      "image": "/uploads/8e3af5e73ebcae24e07b1ce4037d3f623628.webp",
+      "category_id": "1",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 16,
+      "name": "NG体育",
+      "url": "https://pwrue.tprsmi.com/app/register.php?site_id=1019&pt=36E41FA4-2BFE-F94A-EA75-2506670B955C",
+      "image": "/uploads/540e458d49ca958bb04ef0be76ab02c92490.webp",
+      "category_id": "1",
+      "badge": "官方",
+      "subtitle": ""
+    },
+    {
+      "id": 10,
+      "name": "征途国际",
+      "url": "https://jnjdp.tprsmi.com/app/register.php?site_id=1031&pt=889076C0-E606-0673-CF17-05DA488A17B5",
+      "image": "/uploads/395d8c28f31148fbb0a94f918313451d4fef.webp",
+      "category_id": "none",
+      "badge": "官方",
+      "subtitle": ""
+    }
+  ],
+  "quick_count": 12,
+  "nav": [
+    {
+      "url": "/hub-lottery.html",
+      "icon": "/assets/aurora-nav-lottery.webp",
+      "label": "开奖"
+    },
+    {
+      "url": "/hub-loading.html",
+      "icon": "/assets/aurora-nav-trial.webp",
+      "label": "试玩"
+    },
+    {
+      "url": "/",
+      "icon": "/assets/aurora-nav-home.webp",
+      "label": "主页"
+    },
+    {
+      "url": "/hub-discover.html",
+      "icon": "/assets/aurora-nav-discover.webp",
+      "label": "发现"
+    },
+    {
+      "url": "/hub-account.html",
+      "icon": "/assets/aurora-nav-member.webp",
+      "label": "我的"
+    }
+  ],
+  "popup": {
+    "image": "",
+    "title": "新人必红",
+    "text": "1000反588!注册页面要记住自己的账号！"
+  }
+}
